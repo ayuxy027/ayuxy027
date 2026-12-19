@@ -6,7 +6,7 @@
     <td>
       <ul>
         <li>
-          <strong>Generative AI Developer</strong> •<strong> 15× Hackathon Winner</strong> • <strong>Founding Engineer</strong>
+          <strong>Generative AI Developer</strong> •<strong> 16× Hackathon Winner</strong>
         </li>
         <li>3 years of experience in software development.</li>
         <li>Building across <strong>Generative AI</strong> and the <strong>JS Ecosystem</strong>.</li>
